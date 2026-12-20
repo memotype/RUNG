@@ -1,0 +1,37 @@
+RUNG License (RUNG-1.0-rc1)
+Reciprocal Use, No Gatekeeping
+
+Copyright (c) <year> <copyright holder>
+
+Permission is granted, free of charge, to use, copy, modify,
+merge, publish, distribute, sublicense, and sell this work,
+subject to the following conditions:
+
+1. This copyright notice and license must accompany all copies
+   or substantial portions of this work.
+
+2. If you substantially rely on this work to develop, train,
+   or improve an AI system or service made available to others,
+   you must permit its users to use it and its outputs to
+   develop, train, evaluate, and improve other AI systems,
+   including competing systems.
+
+3. You may not circumvent these freedoms through contractual,
+   technical, financial, or indirect restrictions, or deny
+   access solely on the grounds of competition.
+
+Reasonable charges, resource limits, security measures, and
+privacy protections are permitted. Competition alone does not
+constitute abuse.
+
+Incidental use of general-purpose tools is exempt from
+reciprocity. No public release of private systems, proprietary
+code, model weights, or confidential data is required.
+
+Nothing in this license limits rights otherwise granted by law.
+
+THIS WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THIS WORK.
