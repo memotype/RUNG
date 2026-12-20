@@ -1,0 +1,43 @@
+name: Adversarial scenario
+description: Test RUNG against a loophole, an unintended restriction, or an ambiguous case.
+title: "[Scenario] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use one hypothetical or public example per issue. Omit private details.
+        [Read RC1](https://github.com/memotype/RUNG/blob/main/RUNG-1.0-rc1.txt) or [join the general discussion](https://github.com/memotype/RUNG/issues/2).
+  - type: input
+    id: provision
+    attributes:
+      label: Version and relevant wording
+      placeholder: "1.0-rc1, Section 3, access solely on the grounds of competition"
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: What happens?
+      description: Who uses the work, how do they use it, and who is affected?
+      placeholder: A provider denies access to a startup that has announced a competing product but has no customers yet.
+    validations:
+      required: true
+  - type: textarea
+    id: reading
+    attributes:
+      label: What does the current wording allow or prohibit?
+      description: Explain how someone could interpret the text. Include competing readings if useful.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should happen, and why?
+      description: Describe the intended outcome and any tradeoffs for users or providers.
+    validations:
+      required: true
+  - type: textarea
+    id: edit
+    attributes:
+      label: Suggested wording or supporting references (optional)
+      description: A short edit, a counterexample, or a link to a relevant source is welcome.
